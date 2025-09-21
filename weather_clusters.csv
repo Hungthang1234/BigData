@@ -1,0 +1,10 @@
+city,temp,humidity,prediction
+Hanoi,27.83,88,1
+Ho Chi Minh,30.47,84,1
+Da Nang,31.29,73,0
+Can Tho,28.73,93,1
+Nha Trang,29.65,77,0
+Hue,32.25,70,0
+Vinh,30.15,66,0
+Da Lat,18.34,93,2
+Quy Nhon,28.53,76,0
